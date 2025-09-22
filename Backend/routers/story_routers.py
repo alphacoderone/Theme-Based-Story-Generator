@@ -18,6 +18,10 @@ router = APIRouter(
     tags=["stories"]
 )
 
+@router.get("/")
+def read_story_root():
+    return {"message": "Story router is working"}
+
 def get_session_id(session_id: Optional[str] = Cookie(None)):
     if not session_id:
         session_id = str(uuid.uuid4())
