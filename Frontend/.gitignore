@@ -25,3 +25,5 @@ dist-ssr
 
 # Confidential Information
 .env
+.env.local
+.env.*.local
